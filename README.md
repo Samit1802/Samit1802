@@ -59,7 +59,7 @@ flowchart LR
 | Project | What it does |
 | --- | --- |
 | [🛒 NITH Thrift](https://github.com/Samit1802/NITH_Thrift) | Kotlin marketplace app for students to buy and sell items on campus. |
-| ⛑️ SafeSphere | Smart safety helmet: edge sensor processing sends compact LoRa alerts to a local emergency dashboard—no cell tower or Wi-Fi required. |
+| [⛑️ SafeSphere](https://github.com/Naman1177/Safe-sphere) | Smart safety helmet: edge sensor processing sends compact LoRa alerts to a local emergency dashboard—no cell tower or Wi-Fi required. |
 
 <div align="center">
 
