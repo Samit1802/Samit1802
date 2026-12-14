@@ -10,7 +10,7 @@
 <a href="https://kotlinlang.org/"><img src="https://img.shields.io/badge/Kotlin-0f172a?style=for-the-badge&logo=kotlin&logoColor=7F52FF" alt="Kotlin" /></a>
 <a href="https://react.dev/"><img src="https://img.shields.io/badge/React-0f172a?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" /></a>
 <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-0f172a?style=for-the-badge&logo=fastapi&logoColor=009688" alt="FastAPI" /></a>
-<a href="https://en.wikipedia.org/wiki/LoRa"><img src="https://img.shields.io/badge/LoRa-0f172a?style=for-the-badge&logo= Semtech&logoColor=22D3EE" alt="LoRa" /></a>
+<a href="https://en.wikipedia.org/wiki/LoRa"><img src="https://img.shields.io/badge/LoRa-0f172a?style=for-the-badge&logoColor=22D3EE" alt="LoRa" /></a>
 
 </div>
 
@@ -58,8 +58,8 @@ flowchart LR
 
 | Project | What it does |
 | --- | --- |
-| [🛒 NITH Thrift](https://github.com/Samit1802) | Kotlin marketplace app for students to buy and sell items on campus. |
-| [⛑️ SafeSphere](https://github.com/Samit1802) | Smart safety helmet: edge sensor processing sends compact LoRa alerts to a local emergency dashboard—no cell tower or Wi-Fi required. |
+| [🛒 NITH Thrift](https://github.com/Samit1802/NITH_Thrift) | Kotlin marketplace app for students to buy and sell items on campus. |
+| ⛑️ SafeSphere | Smart safety helmet: edge sensor processing sends compact LoRa alerts to a local emergency dashboard—no cell tower or Wi-Fi required. |
 
 ## 📊 GitHub at a glance
 
