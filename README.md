@@ -1,6 +1,6 @@
 <div align="center">
 
-# ⚡ Hey, I'm Samit ⚡
+#  Hey, I'm Samit 
 
 ### Electrical Engineering | NIT Hamirpur
 
