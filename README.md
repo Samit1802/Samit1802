@@ -61,15 +61,6 @@ flowchart LR
 | [🛒 NITH Thrift](https://github.com/Samit1802/NITH_Thrift) | Kotlin marketplace app for students to buy and sell items on campus. |
 | ⛑️ SafeSphere | Smart safety helmet: edge sensor processing sends compact LoRa alerts to a local emergency dashboard—no cell tower or Wi-Fi required. |
 
-## 📊 GitHub at a glance
-
-<div align="center">
-
-<a href="https://github.com/Samit1802"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Samit1802&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Samit's GitHub statistics" /></a>
-<a href="https://github.com/Samit1802"><img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samit1802&layout=compact&theme=tokyonight&hide_border=true" alt="Samit's most-used programming languages" /></a>
-
-</div>
-
 <div align="center">
 
 ### Thanks for stopping by ✨
