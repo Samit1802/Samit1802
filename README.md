@@ -35,11 +35,15 @@ class Samit:
         return "Turn weather data into smarter solar panel cleaning"
 ```
 
-## 🌞 Featured build · Solar Soiling & Cleaning Optimizer
+<div align="center">
+
+<a href="https://github.com/Samit1802/solar-soiling"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b132b,45:0f766e,100:facc15&height=150&section=header&text=SOLAR%20SOILING%20%26%20CLEANING%20OPTIMIZER&fontSize=27&fontColor=ffffff&animation=fadeIn&fontAlignY=42&desc=When%20should%20a%20panel%20be%20cleaned%3F&descAlignY=68&descSize=16" alt="Solar Soiling and Cleaning Optimizer — when should a panel be cleaned?" /></a>
+
+</div>
 
 <a href="https://github.com/Samit1802/solar-soiling"><img align="right" width="145" src="https://img.shields.io/badge/PROJECT-IN_PROGRESS-f59e0b?style=for-the-badge&logo=github&logoColor=white" alt="Project in progress" /></a>
 
-**When should a solar panel be cleaned?** This project weighs the energy lost to dust against cleaning costs, while factoring in rain that may wash panels naturally.
+**Dust quietly eats energy. Cleaning costs money.** This project estimates when washing a solar panel is worth it, while factoring in rain that may wash panels naturally.
 
 - 📉 Models soiling loss and rain wash-off with weather, PM10, and `pvlib`
 - ⚙️ FastAPI backend, telemetry ingestion, SQLite storage, and daily audits
@@ -63,7 +67,7 @@ flowchart LR
 
 <div align="center">
 
-### Thanks for stopping by ✨
+<a href="https://capsule-render.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=130&section=footer&text=Thanks%20for%20stopping%20by&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=65" alt="Thanks for stopping by" /></a>
 
 *Curious about building something at the intersection of energy, electronics, and software? Let's connect.*
 
