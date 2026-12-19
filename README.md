@@ -37,7 +37,7 @@ class Samit:
 
 <div align="center">
 
-<a href="https://github.com/Samit1802/solar-soiling"><img src="./assets/solar-soiling-banner.svg" alt="Solar Soiling and Cleaning Optimizer — when should a panel be cleaned?" /></a>
+<a href="https://github.com/Samit1802/solar-soiling"><img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&amp;fit=crop&amp;w=1200&amp;h=300&amp;q=85" alt="Solar panels at a utility-scale solar farm" width="1200" /></a>
 
 </div>
 
